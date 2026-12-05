@@ -2,7 +2,7 @@
 
 I am an aspiring **Full-Stack Web Developer** with a solid foundation in HTML5, CSS3, and JavaScript. Drawing from my previous experience in logistics, I have learned the value of structured processes, precision, and meeting deadlines—skills I now apply to building organized, semantic, and maintainable interfaces.
 
-I have been coding since I was 16. I completed my training through **TripleTen** and furthered my studies with video courses by Gustavo Guanabara. I am committed to continuous learning, always ready to take on new challenges and grow with every project.
+I have been coding since I was 16. I am currently studying through **TripleTen** and furthering my studies with video courses by Gustavo Guanabara. I am committed to continuous learning, always ready to take on new challenges and grow with every project.
 
 ---
 
