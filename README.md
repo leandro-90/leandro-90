@@ -16,7 +16,9 @@ I have been coding since I was 16. I completed my training through **TripleTen**
 
 - **Semantic HTML5:** Focus on forms and accessibility (alt text, proper heading hierarchy, appropriate `lang` attributes).
 - **CSS3:** Flexbox, CSS Grid, media queries, and Normalize CSS.
-- **BEM Methodology:** Organizing styles into files based on blocks (`blocks/`, `pages/`, `vendor/`). - **JavaScript (DOM):** Element manipulation, event handling, forms, `<template>` elements, and `localStorage`. - **Tools:** Git, GitHub, GitHub Pages, VS Code, Prettier, and EditorConfig.
+- **BEM Methodology:** Organizing styles into files based on blocks (`blocks/`, `pages/`, `vendor/`).
+- **JavaScript (DOM):** Element manipulation, event handling, forms, `<template>` elements, and `localStorage`.
+- **Tools:** Git, GitHub, GitHub Pages, VS Code, Prettier, and EditorConfig.
 
 ---
 
@@ -33,7 +35,8 @@ I have been coding since I was 16. I completed my training through **TripleTen**
 I am open to new opportunities and exchanging ideas about web development.
 
 - GitHub: [@leandro-90](https://github.com/leandro-90)
-<!-- Adicione aqui seu LinkedIn e e-mail de contato -->
+- LinkedIn: [Leandro Ferreira](https://www.linkedin.com/in/leandro-ferreira-65012844a/)
+- Discord: `leandro_f.98`
 
 <!--
 **leandro-90/leandro-90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
